@@ -2,11 +2,15 @@
 
 [Read the research story](blog.md) · [Explore the original movie](demo/index.html) · [View the paired test plot](bridge/paired_paths.svg)
 
-## Predicting future ESM features with matched model capacity
+## How does ProtMotion-JEPA compare with the baselines?
 
-**JEPA reached 0.569237 Å on 20 previously examined AdK DIMS test paths.** It beat the strongest non-JEPA model on 17 paths. The average reduction was 0.000390 Å (0.068%), with a paired whole-path bootstrap 95% interval of 0.000257–0.000519 Å. The difference is statistically detectable in this comparison and small in magnitude. The test paths were reused during the broader project. These exploratory results do not establish an independent replication, a biologically meaningful advantage or a public SOTA.
+**ProtMotion-JEPA reached 0.569237 Å and beat all three neural baselines on every test path.** Mean Cα RMSD fell by **13.59% versus Transformer, 11.92% versus GVP-GNN and 11.64% versus EGNN**. All models forecast the same 640 windows, using eight observed frames to predict the structure ten frames ahead. The three coordinate-based baselines average three seeds per path. ProtMotion-JEPA also uses a frozen ESM-IF1 encoder.
 
-| Forecast | Test RMSD (Å) | Reduction with JEPA | Paths improved | Adjusted p |
+![Path-level RMSD for ProtMotion-JEPA, Transformer, GVP-GNN and EGNN on the same 20 paths](bridge/baseline_paths.svg)
+
+**How much did the JEPA objective contribute?** Holding model capacity and inputs fixed, predicting future features instead of reconstructing current ones reduced RMSD on 17 of 20 paths. The mean gain was 0.000390 Å (0.068%, paired bootstrap 95% interval 0.000257–0.000519 Å). Most of the advantage over the neural baselines was already present in the shared forecast. These results are exploratory because we reused the test paths during development.
+
+| Forecast | Test RMSD (Å) | RMSD reduction with ProtMotion-JEPA | Paths improved | Adjusted p |
 | --- | ---: | ---: | ---: | ---: |
 | Transformer | 0.658774 | 13.591% | 20/20 | 0.0000134 |
 | GVP-GNN | 0.646302 | 11.924% | 20/20 | 0.0000134 |
@@ -15,7 +19,7 @@
 | Earlier stacked present ESM | 0.570393 | 0.203% | 16/20 | 0.000813 |
 | Shared non-JEPA forecast | 0.569661 | 0.074% | 19/20 | 0.0000229 |
 | Matched current ESM target | 0.569627 | 0.068% | 17/20 | 0.000160 |
-| **Future ESM target (JEPA)** | **0.569237** | — | — | — |
+| **ProtMotion-JEPA** | **0.569237** | — | — | — |
 
 Both arms start with the same non-JEPA forecast. They use the mean and change of ESM-IF1 features over eight observed frames, subtract variation explained by the forecast pose, and learn regularized canonical directions for each domain. The training target is the frozen embedding at t for the control and t+10 for JEPA. Four groups of directions predict coordinate corrections, with separate weights for rigid motion and deformation. Each arm fits eight coefficients on validation. Neither needs future inputs at inference. This follow-up uses linear latent prediction and is separate from the original GRU experiment.
 
