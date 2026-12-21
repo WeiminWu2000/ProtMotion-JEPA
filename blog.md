@@ -1,4 +1,4 @@
-# Protein-JEPA | Can a model anticipate a protein opening?
+# ProtMotion-JEPA | Can a model anticipate a protein opening?
 
 *Predicting future features improved the forecast on 17 of 20 simulated paths. How much did it help, and what would you see in a single movie?*
 

@@ -16,7 +16,7 @@ def main():
     mpl.rcParams.update(
         {
             "svg.fonttype": "none",
-            "svg.hashsalt": "protein-jepa",
+            "svg.hashsalt": "protmotion-jepa",
             "font.family": "DejaVu Sans",
             "font.size": 11,
         }

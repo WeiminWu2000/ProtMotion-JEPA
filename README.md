@@ -1,4 +1,4 @@
-# Protein-JEPA
+# ProtMotion-JEPA
 
 [Read the research story](blog.md) · [Explore the original movie](demo/index.html) · [View the paired test plot](bridge/paired_paths.svg)
 
