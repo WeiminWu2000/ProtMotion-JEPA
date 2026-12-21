@@ -1,0 +1,5 @@
+{
+  "source": "a0234edf501e27d0800a8eb5a584d5df66353a7159ff8efac318ff26497d5f47",
+  "features": "2afeee952710f1fd205190af1a56cc89de0422c719d0292e738558d274b186eb",
+  "selection": "Equal grids for all arms including no calibration. Choose lowest mean whole-path validation RMSD. Learn coefficients on out-of-fold training predictions only."
+}

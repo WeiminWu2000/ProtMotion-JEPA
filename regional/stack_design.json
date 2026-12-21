@@ -1,0 +1,15 @@
+{
+  "files": {
+    "regional.py": "70ac7826d3eb342c408bccec3bc78d2386a1d9e8df47a8c2dd7e4e3b95b17a91",
+    "regional_stack.py": "4f07321fe5e87c49f94e11f9144cb6cd1b8b292dd73ac8e89f687385b971cfda",
+    "regional/settings.json": "b332a21574b0389386f4ed7756da93f4c5dc588eafced6abc282422f1fcc6bf5",
+    "regional/comparison_plan.json": "66997da7d45572dfa72a6dc9c0928d93119c0bc0ca566460f392b80842ce0875",
+    "readout_blend.py": "d05e5addad21dda97486b28197d9d5e89b5cc949adfbdf7e03d5f152dd769f05",
+    "eval_readout.py": "cbf0ccf34dc2b49e80a687507cb00842447e6d155677babc29d7b45c24f5836a",
+    "domain_readout.py": "d8a245ca437ce225847883d2a20800b7031ea2585f18283b9c96863d81e7a12d",
+    "latent_readout.py": "804f6dced99d7496444949e7980b7660119b2fb60549527a38100b7690a56c94",
+    "readout/blend_lock.json": "1d93d54af2ad3e121dc114e32117ad8e1b83891ac6860a72b06ea05705cc2e3d",
+    "readout/domain_lock.json": "caf6abfeef9d3323b79c82b49514e5f8ca9d39a2eece60f4462978202212a310"
+  },
+  "rule": "Compare previous, regional, and combined forecasts separately in each arm on the same validation objective. Same candidate weights for present and future. Report all arms."
+}

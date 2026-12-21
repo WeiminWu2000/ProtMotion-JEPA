@@ -1,0 +1,5 @@
+{
+  "source": "a6b1ed512ff03251f86c72e2119c8f4c168d5d61aad24d79d2395b5eac72dfd9",
+  "base": "5d4e917d1199a6f033f061f8ec9a810d61c6dbb4360bd2b87b9f26c8d1df5643",
+  "rule": "Fit separate rigid and deformation coefficients on validation with ridge 0.25. Shared nine control channels plus five JEPA channels. Paired corrected fold t vs refit control and previous paired JEPA, Holm. Unpenalized pooled optima are diagnostic only."
+}

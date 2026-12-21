@@ -1,0 +1,27 @@
+{
+  "source": "c81bc378ad7ebebc22b5e6a6aad6838aa2604521342e6ab2bf618e4755564f29",
+  "grid": "09e68752bc06ae6ba77c4f30773cc2f04564d08da79b2ddc81c4b21e88e759f5",
+  "choices": {
+    "supervised": [
+      "recent",
+      0.35,
+      0.0,
+      96,
+      0.3
+    ],
+    "present": [
+      "trend",
+      0.0,
+      0.1,
+      48,
+      0.3
+    ],
+    "future": [
+      "recent",
+      0.35,
+      0.1,
+      96,
+      0.3
+    ]
+  }
+}

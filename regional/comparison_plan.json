@@ -1,0 +1,10 @@
+{
+  "status": "Exploratory. The original 20 test paths were seen in earlier rounds. New labels and settings will be locked using development data.",
+  "endpoint": "Mean whole-path CA RMSD at t+10 from eight observed frames in the shared CORE reference, Angstroms. Positive reduction favors the predictive arm.",
+  "selection": "Use validation whole-protein RMSD for choice of predictors. Require a lower validation and five-fold development mean than the previous predictive model before reopening test. Compare on the 20 test paths once after locking.",
+  "family": ["supervised", "present", "previous_non_jepa", "transformer", "gvp", "egnn"],
+  "primary": "Exact two-sided paired sign-flip test of mean differences, all 1048576 signs per contrast, under within-path exchangeability. Holm adjustment across the six listed contrasts at 0.05. Identify the strongest non-JEPA by validation RMSD before testing.",
+  "secondary": "Two-sided exact sign tests with separate Holm adjustment, path wins, 95% percentile intervals using 10000 whole-path resamples and seed 42. Also show the previous JEPA model.",
+  "baseline_scores_A": {"transformer": 0.658774, "gvp": 0.646302, "egnn": 0.644231},
+  "neural_seeds": [17,42,73]
+}

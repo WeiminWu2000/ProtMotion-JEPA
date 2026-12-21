@@ -1,0 +1,23 @@
+{
+  "runs/linear_future.pt": "1afcbc49ed6959cae72c76e70eff009d060a36d0885b942054097b153241e68b",
+  "revision/pilot_linear_future17.json": "54f6aac4b8bb17d32f2a7b4c89b1514628ff2617853928a830aa211153190435",
+  "runs/revised_linear_future17.best.pt": "3a52e380d0207df44c2e2496f7cb40dddbd5da3bf92e904fccc7645d6011929d",
+  "runs/revised_linear_future17.final.pt": "af7c8d349773708d9ac9898168bd8ab193b6c2bf7e0508c9661cf1dd25eb95c0",
+  "revision/pilot_linear_future42.json": "77242e1278d733549dbce527b719b9e78ff273f0e87ee26525bf280116b19b5d",
+  "runs/revised_linear_future42.best.pt": "9498cfb0f50b0a5746b1431e3460308257a7b387d0cb864435e94287e12c1ce8",
+  "runs/revised_linear_future42.final.pt": "20d9c633e99bef9a90af691020f39c3ba7715c46cde3770040b47c988fdb296f",
+  "revision/pilot_linear_future73.json": "7ae375a81ed91f5c612c33c084d3ee3c9c9b9b06c183ed027acd7197dce1949b",
+  "runs/revised_linear_future73.best.pt": "001e385c2b0cb937e18b8ebccf63a224fb890386f67dd4c78ecb29ea8be48b35",
+  "runs/revised_linear_future73.final.pt": "c1005a57ba45b8ab1b7335a862edadd0db98ab027d51159f256d44fbe939e845",
+  "runs/linear_control.pt": "51b3c3695091cd96377176199adff98651382bf2ee9d37e3a9a8d1e3a7a40ed3",
+  "revision/pilot_linear_control17.json": "cbf36158b4e1311516303fc1b2e6bff643d99e6973f3250bdbb10f196504d37d",
+  "runs/revised_linear_control17.best.pt": "355b5f828e6b563875a01d5c61a5107e8c65ea365fc96635a3a19416001ab9b6",
+  "runs/revised_linear_control17.final.pt": "32b21ff45ee4516031b60fa0ccfb2237f06fe9da8c2ad81dd796717ef94010c2",
+  "revision/pilot_linear_control42.json": "d18eb1bc1cc27094196736a7688db94fc32e775fddcc64c6ce5a2b15d34a9887",
+  "runs/revised_linear_control42.best.pt": "2e75ffb7cf57323329f7e2e44132163e26e78ef97fbf54cadd2a7077b204b4f4",
+  "runs/revised_linear_control42.final.pt": "5299235b922d9617dacad674fdae063f4a8a94e520f9b93ec28946f9c8f13070",
+  "revision/pilot_linear_control73.json": "f824f7b5ce343c8e023fb427f1fc39788322ce82f06748dafc91805e4986b0ac",
+  "runs/revised_linear_control73.best.pt": "8ed13c277d694118032a32b27721459d075ea09e8c71b123623fbc969d5dc7f2",
+  "runs/revised_linear_control73.final.pt": "73eb6867c7af6b9b62099107f43dbbbf79555b516267531876d914cbb9153ca8",
+  "revision/selection.json": "2a7b4679e30e5de9ed3588d3240738d75f09be5ee7aafcb45541674b743f3b42"
+}

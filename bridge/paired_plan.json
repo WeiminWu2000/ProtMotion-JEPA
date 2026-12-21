@@ -1,0 +1,10 @@
+{
+  "source": "60a52dce486d8ba13b9044dc7795319100bd3ddf6f3e069008790ff880d70764",
+  "inputs": "f227f1ffa69e958b3e13a9de79ff3945b4d2f814019b8b47f3c9b45f1a6c2e13",
+  "base": "ee8ffd331071332f4fa2ea91d6254bebe87e429c8e1b2fc79d075404fbc64f66",
+  "correction": [
+    0,
+    0.3
+  ],
+  "rule": "Identical validation-selected present correction on both prior forecasts. Compare to the strongest non-JEPA arm. Development only. No selection."
+}

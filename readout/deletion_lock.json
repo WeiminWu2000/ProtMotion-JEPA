@@ -1,0 +1,21 @@
+{
+  "settings": {
+    "future": [
+      1.0,
+      0.01,
+      0.3
+    ],
+    "present": [
+      0.1,
+      0.01,
+      0.1
+    ],
+    "geometry": [
+      1.0,
+      0.01,
+      0.1
+    ]
+  },
+  "design": "8dfa5e196deefea7d9b3a0d527f9007e88c8e4e8cc0bff33bf238720c9ff7791",
+  "grid": "c2993e818b3d9ec1938324ac347b82c2624e2ad439e1a47c1afa7cbd30e81468"
+}

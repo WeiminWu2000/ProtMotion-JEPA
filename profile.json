@@ -1,0 +1,9 @@
+{
+  "seconds64": 46.40240132249892,
+  "frames": 18332,
+  "projected_seconds": 13291.387828813284,
+  "max_abs_diff": 8.03917646408081e-06,
+  "gpu": "NVIDIA A100 80GB PCIe",
+  "peak_bytes": 5951603712,
+  "batch": 16
+}

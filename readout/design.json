@@ -1,0 +1,5 @@
+{
+  "source": "804f6dced99d7496444949e7980b7660119b2fb60549527a38100b7690a56c94",
+  "previous": "e7d744a3462ba9ed01336d75feb3c883bf9920d4590280ed488d54aa792a968c",
+  "rule": "Validation selects a nonnegative correction including zero per arm. Five disjoint training folds, fixed settings. No test access. Compare with uncorrected supervised forecast, direct correction, geometry and present targets."
+}

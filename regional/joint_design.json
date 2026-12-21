@@ -1,0 +1,6 @@
+{
+  "source": "d27a86afe4370cf67697c5730a361a472f94d62ad3b63c75062d9e06fcbadddd",
+  "previous": "d04329f45156f06153d6b812ce5034efc08ec71a15dcaecb3c5bfff274c5e866",
+  "plan": "66997da7d45572dfa72a6dc9c0928d93119c0bc0ca566460f392b80842ce0875",
+  "rule": "Consider the union of present and predictive heads with the same weight grid. Keep the lowest validation RMSD predictive candidate, and use precisely the same present and supervised controls. Report both predictive variants on development data."
+}

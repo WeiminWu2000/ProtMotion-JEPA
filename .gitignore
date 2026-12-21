@@ -1,0 +1,10 @@
+.data/
+.model/
+.browser/
+raw/
+cache/
+runs/
+__pycache__/
+*.pt
+*.dcd
+*.tmp

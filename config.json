@@ -1,0 +1,14 @@
+{
+  "model": "esm_if1_gvp4_t16_142M_UR50", "revision": "fair-esm 2.0.1",
+  "history": 8, "horizon": 10, "cap": 32,
+  "origins": "unique rounded linspace from 7 through T-11 inclusive",
+  "split_seed": 42, "seeds": [17,42,73],
+  "sampling": "uniform training path then uniform selected origin, with replacement",
+  "optimizer": "AdamW", "lr": 0.0005, "weight_decay": 0.01, "clip": 1,
+  "scheduler": "cosine to zero over all updates", "epochs": 20, "steps": 100, "batch": 64,
+  "jepa": {"B": 0, "C": 0.2},
+  "validation": "each epoch, minimum mean path CA RMSD in Angstrom, earliest tie",
+  "bootstrap": {"paths_with_replacement": 2000, "seed": 42, "percentiles": [2.5,97.5]},
+  "training_device": "CPU, two OpenMP threads",
+  "budget": "full split, all origins up to cap, three pairs, one shared GPU, 16 GiB allocator ceiling"
+}

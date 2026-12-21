@@ -1,0 +1,31 @@
+{
+  "files": {
+    "motion.py": "6f7b0013c2338e70cf48168ca96e9d97d2305ecc96e13d50f04de84c33bec1c1",
+    "adaptive.py": "82bcdb45493360537392a430e3c580f4c9465e5efc0e2f883e7a77e79d719ed9",
+    "paired_motion.py": "1897af889a72558cae9d0933034407e8efbf5f383f0e04f13fc0ddc366268e53",
+    "audit_motion.py": "d039c898ac9dd9669e3d396af4a1787bec0f8117fe2f1dd271aaf455604ab297",
+    "advance/validation.json": "3c0d94e1b6dec655f215f923e3ffa0ffa54b98015b3c7d56b121cf0d831e57a1",
+    "advance/grid.json": "1b63d67ede3264465a424fb5a5b634860b5f9c6d2aa050b5307e1dcdcc7e7c78",
+    "advance/filter_screen.json": "9cba133956adcb3afbd4934f4f93f2222ec6f9abb1f4bfb5b8952408f453dc58",
+    "benchmark/lock.json": "2ab9babdbf77fd34d37c7e49a6837d47cae74d53d1a249d52026c6e2cc852302",
+    "linear_jepa.py": "d0c8a72d8569743b41cd9a80b5994ea65d3dd73c1b770ad47ea1f8fae5de10ad",
+    "fit.py": "1f0fbcf35fb9805d8a20c5aef258c1ad7a517dc7cbdd51c14d934f5c0ed02aeb",
+    "common.py": "e85bef253e1d1d89c094d2cf5bcdbc199aea4e462b1c9ea994d8c0f3bb8183a6",
+    "manifest.json": "8236accfe8e4e4c320e0d0c48c01cf8e3cb8d604d9b4768cac65fd189734b44f"
+  },
+  "choices": {
+    "coords": [
+      3,
+      3000
+    ],
+    "control": [
+      "nonlinear",
+      1
+    ],
+    "future": [
+      "nonlinear",
+      1
+    ]
+  },
+  "primary": "control minus future mean trajectory RMSD in Angstroms. Exploratory reuse of 20 test paths. Whole-path bootstrap 10000 seed 42. Two-sided sign test."
+}

@@ -1,0 +1,110 @@
+{
+  "name": "linear_future",
+  "seed": 17,
+  "selected": 20,
+  "validation": 0.6655851602554321,
+  "epochs": [
+    {
+      "epoch": 1,
+      "validation": 0.6931130290031433,
+      "J": null
+    },
+    {
+      "epoch": 2,
+      "validation": 0.6849097013473511,
+      "J": null
+    },
+    {
+      "epoch": 3,
+      "validation": 0.6809896230697632,
+      "J": null
+    },
+    {
+      "epoch": 4,
+      "validation": 0.6790584921836853,
+      "J": null
+    },
+    {
+      "epoch": 5,
+      "validation": 0.6759159564971924,
+      "J": null
+    },
+    {
+      "epoch": 6,
+      "validation": 0.673308253288269,
+      "J": null
+    },
+    {
+      "epoch": 7,
+      "validation": 0.6749144792556763,
+      "J": null
+    },
+    {
+      "epoch": 8,
+      "validation": 0.6717162132263184,
+      "J": null
+    },
+    {
+      "epoch": 9,
+      "validation": 0.6725479364395142,
+      "J": null
+    },
+    {
+      "epoch": 10,
+      "validation": 0.6695826649665833,
+      "J": null
+    },
+    {
+      "epoch": 11,
+      "validation": 0.6700180768966675,
+      "J": null
+    },
+    {
+      "epoch": 12,
+      "validation": 0.6701233386993408,
+      "J": null
+    },
+    {
+      "epoch": 13,
+      "validation": 0.6677924394607544,
+      "J": null
+    },
+    {
+      "epoch": 14,
+      "validation": 0.6669198274612427,
+      "J": null
+    },
+    {
+      "epoch": 15,
+      "validation": 0.6668126583099365,
+      "J": null
+    },
+    {
+      "epoch": 16,
+      "validation": 0.6664670705795288,
+      "J": null
+    },
+    {
+      "epoch": 17,
+      "validation": 0.6656381487846375,
+      "J": null
+    },
+    {
+      "epoch": 18,
+      "validation": 0.6657577157020569,
+      "J": null
+    },
+    {
+      "epoch": 19,
+      "validation": 0.6656051874160767,
+      "J": null
+    },
+    {
+      "epoch": 20,
+      "validation": 0.6655851602554321,
+      "J": null
+    }
+  ],
+  "seconds": 50.69407951645553,
+  "parameters": 636258
+}

@@ -1,0 +1,25 @@
+{
+  "files": {
+    "axes_eval.py": "048e2c52371e4c472a6a102faf654dbc6cee8ece14794dc9042fd28db37dd1a1",
+    "bridge/axes_weights.json": "6d7a87bcdfd2f1ed4ebb723233630df26b9161fdef29317973a71855893c0672",
+    "bridge/axes.json": "08cabd0583337266505fe824df338e8142d5d7ac30c8c5e3f4038bc3398ef2a3",
+    "bridge/axes_plan.json": "69fc3b89eb2aebe56ed5267c8c3aefb7c248a12693db27db9a1bafcf3fa38292",
+    "bridge/validation.json": "4c07fb448e06b6cdc032689a2dea3ee26413cfdb590051a184f23c0f39ca0928",
+    "stacking/plan.json": "b0e7ccbe9500b589e613fb92243935a0538c937e546ec1d629bbd426c28ca6a3",
+    "stacking/test.json": "239594e60339d687a8d26986b3da9299b52b63ffc7d19f31036877f7bce79526",
+    "runs/stacking/predictions.npz": "1a2f824787e43141bfbb0d55a9fa5541ef3f229e9d2185c86454fc166f47b0ba",
+    "runs/bench/predictions.npz": "6b894fbd8434dc8ed65c9039af1453b81f645f11d7d3c2eea72cb215fad02a4b",
+    "stacking_fit.py": "a0234edf501e27d0800a8eb5a584d5df66353a7159ff8efac318ff26497d5f47",
+    "common.py": "e85bef253e1d1d89c094d2cf5bcdbc199aea4e462b1c9ea994d8c0f3bb8183a6"
+  },
+  "family": [
+    "present",
+    "base",
+    "stacked_present",
+    "stacked_supervised",
+    "transformer",
+    "gvp",
+    "egnn"
+  ],
+  "rule": "One exploratory replay on the reused test split. No selection. Exact paired two-sided sign flips with Holm over seven controls. Separately Holm-adjusted two-sided sign tests. Whole-path bootstrap seed 42, 10000 draws."
+}

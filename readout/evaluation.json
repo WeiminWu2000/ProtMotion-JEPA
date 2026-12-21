@@ -1,0 +1,14 @@
+{
+  "files": {
+    "eval_readout.py": "cbf0ccf34dc2b49e80a687507cb00842447e6d155677babc29d7b45c24f5836a",
+    "readout/blend_lock.json": "1d93d54af2ad3e121dc114e32117ad8e1b83891ac6860a72b06ea05705cc2e3d",
+    "readout/domain_lock.json": "caf6abfeef9d3323b79c82b49514e5f8ca9d39a2eece60f4462978202212a310",
+    "readout/blend_cv.json": "61a183fdb8409be3dc699f6b0d58ed0a34fe8bf6095c662499d53a8a203a953f",
+    "readout/blend_design.json": "4c4bb90992c85f999047f9fc46f078375b9bc71bce89141e8a41bfe3637c7304",
+    "readout/domain_design.json": "07f66770ac2096c47924628920af2229670aab51e9d9f000c2776fe3665bb9b2",
+    "runs/temporal/predictions.npz": "5434444330cfc3ae87c3e34c1330cbdc5b07a5a642c2027c70d165540948f57f",
+    "manifest.json": "8236accfe8e4e4c320e0d0c48c01cf8e3cb8d604d9b4768cac65fd189734b44f"
+  },
+  "primary": "present",
+  "rule": "Reused test, compare with validation-selected present-feature combination. Report supervised and uncombined predictors. Bootstrap 10000 paths draws seed 42 and exact two-sided sign test. No test tuning."
+}

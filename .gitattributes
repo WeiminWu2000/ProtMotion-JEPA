@@ -1,0 +1,3 @@
+# Preserve generated artifacts byte-for-byte for the recorded checksums.
+*.csv -text whitespace=cr-at-eol
+*.svg -text whitespace=-blank-at-eol

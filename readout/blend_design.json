@@ -1,0 +1,24 @@
+{
+  "files": {
+    "readout_blend.py": "d05e5addad21dda97486b28197d9d5e89b5cc949adfbdf7e03d5f152dd769f05",
+    "readout/domain_lock.json": "caf6abfeef9d3323b79c82b49514e5f8ca9d39a2eece60f4462978202212a310",
+    "readout/domain_cv.json": "e789dd54dfbd189ef56246d5ec10b6f91285ad9df486ce3846069f0d79d35aeb"
+  },
+  "families": {
+    "supervised": [
+      "geometry",
+      "direct"
+    ],
+    "present": [
+      "geometry",
+      "direct",
+      "present"
+    ],
+    "future": [
+      "geometry",
+      "direct",
+      "future"
+    ]
+  },
+  "rule": "Tune all correction strengths using whole-pose validation RMSD. Compare future against validation-best non-JEPA and report the previous local coordinate fit. Training folds refit all base estimators. Development only."
+}

@@ -1,0 +1,20 @@
+{
+  "primary": "present",
+  "files": {
+    "stacking_eval.py": "3ac864479ec34f4fe9f4727d2464d5df4546b424365feda3dcb14b950c7a52fc",
+    "stacking_check.py": "d0620c6a35da793bf8e4277306f1e1ff9cd39f7c9e55d4b5b7fb57641cf9b849",
+    "stacking/stability.json": "5b2f7b88d675bd6ae8ff4d7f4a1f451113bf4036ff73b941c09c6524fa4259fc",
+    "stacking_fit.py": "a0234edf501e27d0800a8eb5a584d5df66353a7159ff8efac318ff26497d5f47",
+    "stack_features.py": "e0d43906ad56cad9b8b9e22d46362e22fa21a604efe64805a6d127da6f061301",
+    "regional_eval.py": "f928464304f51397b55d86c73596257f5d7db89804b4fb76c8da3f7ea6e6c461",
+    "stacking/plan.json": "b0e7ccbe9500b589e613fb92243935a0538c937e546ec1d629bbd426c28ca6a3",
+    "stacking/model.json": "25ee841cbcf6f57c32412bd8a712ae10629f258e5c021f7773cc08aeb6208c39",
+    "stacking/calibration_grid.json": "d718b8017cc262985aea49e4ffe27aa7aa3bd7e1ae758844eaf1fa12fb4aee21",
+    "stacking/design.json": "2afeee952710f1fd205190af1a56cc89de0422c719d0292e738558d274b186eb",
+    "stacking/calibration.json": "1ae519e99e6b4d7f2652f7744d95917e38d8798666a8c2cb32a86699d3be5666",
+    "runs/readout/predictions.npz": "a50b58557abab2b175daf348fccea083b42b141170bfe344d65aa2d99c2d6898",
+    "runs/regional/predictions.npz": "1902e745d341b3edcaf067b9308326b62dff1ec59a98ef2771e5e90d3695e2d1",
+    "runs/bench/predictions.npz": "6b894fbd8434dc8ed65c9039af1453b81f645f11d7d3c2eea72cb215fad02a4b",
+    "manifest.json": "8236accfe8e4e4c320e0d0c48c01cf8e3cb8d604d9b4768cac65fd189734b44f"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "files": {
+    "bridge.py": "ee8ffd331071332f4fa2ea91d6254bebe87e429c8e1b2fc79d075404fbc64f66",
+    "nested_fit.py": "fc719e5b6946834990842f92e9d36d135429985a34714dd4b4a57c2c3e03c5ed",
+    "nested/plan.json": "9dda7eff6c9a49d779a23d653b5a4a9f87f5d12c33a5166848bd6324e25d6d7a",
+    "nested/results.json": "54a949e3dfda0aad37fae849b445118924892f6b858ba89a109896f23e2ff3fb",
+    "stacking_fit.py": "a0234edf501e27d0800a8eb5a584d5df66353a7159ff8efac318ff26497d5f47",
+    "manifest.json": "8236accfe8e4e4c320e0d0c48c01cf8e3cb8d604d9b4768cac65fd189734b44f"
+  },
+  "pairs": [
+    [
+      "future",
+      "present"
+    ],
+    [
+      "future",
+      "supervised"
+    ],
+    [
+      "future",
+      "prior_future"
+    ],
+    [
+      "present",
+      "prior_present"
+    ]
+  ],
+  "method": "Select by mean validation path RMSD including no change. Corrected fold t with Holm over four comparisons. Development data only."
+}

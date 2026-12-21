@@ -1,0 +1,5 @@
+{
+  "source": "3dcc8efa01e2bf999276f756c3afa74ba44c3f0e9998b954c350a2fcdb24b116",
+  "parent": "c2b1691da84fe0fb97ad3921b6a1396add7cadfaaebc25c4d447aaaf72f7044d",
+  "rule": "Development only. Fit the same grid with whole-path decoder deletion across three targets. Keep prior tuned arms as controls. No test inputs."
+}

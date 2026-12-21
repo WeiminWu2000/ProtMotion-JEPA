@@ -1,0 +1,36 @@
+{
+  "files": {
+    "history_jepa.py": "2120652423d32d160516e98e3c0aa44b1ddbd7da3a7f0dd8cd72ae6326ae00ac",
+    "history_stack.py": "98b9511fd589f10604a4a6c57ceaef87e609afbff942cf5aed5ab94106e36666",
+    "history/stack.json": "285c4133b6c99ccf8310e67c486d0db13c8642f0c25d76558634aa83ba869056",
+    "audit_history.py": "db1e1ef932fcdaf092854b04d3f0bb3c144dec5a908e039f2878566f248672e7",
+    "audit_motion.py": "d039c898ac9dd9669e3d396af4a1787bec0f8117fe2f1dd271aaf455604ab297",
+    "history/validation.json": "67714e17a01e7d2e8148008dff3cc9586697d06ed246431b63d8fbb560a7cdb9",
+    "history/development.json": "7de9acfc1a04effd3e4e9c0c0d4ccc717b1e6caf6124cc06eb2d2966dbcd9819",
+    "advance/lock.json": "7a195096a64e83c1a2c9f7860e8c51d112580c08c9a822dc195ce1ca87209d8f",
+    "advance/test.json": "43041a54afad577e0948c10d9e24b91e9c8237346a11d92e5ef0f9fdeb776fe9",
+    "runs/advance/predictions.npz": "8f8b0bdce4adedeb19a145b54be462d814980e0d760f9162934112f108598183",
+    "manifest.json": "8236accfe8e4e4c320e0d0c48c01cf8e3cb8d604d9b4768cac65fd189734b44f"
+  },
+  "choices": {
+    "direct": [
+      "trend",
+      0.3
+    ],
+    "control": [
+      1,
+      "dual",
+      0.3,
+      256,
+      0.3
+    ],
+    "future": [
+      0,
+      "trend",
+      0.3,
+      128,
+      0.6
+    ]
+  },
+  "primary": "Validation-best non-JEPA versus future, mean path RMSD. Also report matched, tuned reconstruction and direct ESM. Reused test. Whole-path bootstrap 10000 draws seed 42 and two-sided exact sign tests."
+}

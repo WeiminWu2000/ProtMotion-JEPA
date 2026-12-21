@@ -1,0 +1,47 @@
+{
+  "design": "07f66770ac2096c47924628920af2229670aab51e9d9f000c2776fe3665bb9b2",
+  "grid": "a4b94c0cac8a806e782e39cd64a8e2b100f7b2288ca46cd731fdac073ad936b1",
+  "primary": "geometry",
+  "settings": {
+    "future": [
+      true,
+      0.1,
+      0.1,
+      false,
+      0.6
+    ],
+    "present": [
+      true,
+      0.1,
+      0.01,
+      false,
+      0.3
+    ],
+    "geometry": [
+      true,
+      0.1,
+      0.01,
+      false,
+      0.3
+    ],
+    "direct": [
+      true,
+      0.1,
+      0.0,
+      false,
+      0.1
+    ]
+  },
+  "validation": {
+    "baseline": 0.5737743006753767,
+    "future": 0.5727402096795109,
+    "present": 0.5733778495219088,
+    "geometry": 0.5728001955954644,
+    "direct": 0.5734168731747472,
+    "pooled_present": 0.573737264247981,
+    "pooled_geometry": 0.5737118212679309,
+    "pooled_direct": 0.5737725290110168,
+    "deleted_present": 0.57370738251219,
+    "deleted_geometry": 0.5736900632399758
+  }
+}

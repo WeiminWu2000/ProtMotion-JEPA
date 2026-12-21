@@ -1,0 +1,38 @@
+{
+  "source": "48e66e72c5e055e961ff26910511fe7813c6d10b9f0793e291f6e46a1687489a",
+  "grid": "0c0467f39fa24faae85e54cd5ae6f724cf41f292d97e9a9d63b76c7862501778",
+  "winner": "future",
+  "control": "supervised",
+  "choices": {
+    "supervised": [
+      "recent",
+      0.0,
+      256,
+      1.0
+    ],
+    "control": [
+      "recent",
+      0.1,
+      128,
+      1.0
+    ],
+    "future": [
+      "recent",
+      1.0,
+      256,
+      1.0
+    ],
+    "past_change": [
+      "recent",
+      0.1,
+      192,
+      1.0
+    ],
+    "future_change": [
+      "recent",
+      0.1,
+      192,
+      1.0
+    ]
+  }
+}

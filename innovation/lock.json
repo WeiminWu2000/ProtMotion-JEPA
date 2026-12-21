@@ -1,0 +1,45 @@
+{
+  "settings": {
+    "control": [
+      0.5739944624095582,
+      "trend",
+      0.03,
+      128,
+      0.6,
+      0.03
+    ],
+    "future": [
+      0.5737638306131253,
+      "trend",
+      0.03,
+      256,
+      1.0,
+      1.0
+    ],
+    "direct": [
+      0.5755774480825737,
+      "trend",
+      10.0
+    ],
+    "supervised": [
+      0.5738100463264371,
+      "trend",
+      0.03,
+      192,
+      1.0,
+      0.0
+    ]
+  },
+  "files": {
+    "innovation.py": "78ac76913cc13b412db95f4cbba107f5cc3fedaa67dc345e69d7ae7699d68ed6",
+    "joint_target.py": "a4473d0cf4c8edb18a6dccd80f65bddf09d33cf95b6baba0412862cdc4cc3463",
+    "innovation/joint.json": "33684c134fbf03974af8f93a52018e01577810d959aff175fc4a5eb390c13e28",
+    "audit_innovation.py": "f77706d0993cfeea6ad34e658fe1a352a9e943b092d992923810003c2c1ec034",
+    "innovation/wide.json": "28140ca62ee4687a79ba5c1fc22296d1e960fc6bc1fc9b98bac38927fde481ed",
+    "innovation/calibrated.json": "078b3accd4d7a6cd8d1db0ea0d8c0a43851b990a1691c26480b0dd055cbde0f5",
+    "history/lock.json": "0bddce07898994439a8767f116e5363824250821e0c5729a95859f86a6fe1351",
+    "history/selection.json": "5f5f4d0c6ae0a5a1b38dad40feaee0ec1ea6c1f02b16994f8e2a591f4a6faed9",
+    "runs/history/predictions.npz": "7d5badddf2f30a6fa290f29b65659cba19048135b452992ce529499c25f5c25a"
+  },
+  "design": "Lowest validation mean trajectory RMSD among non-JEPA methods compared with future ESM. Previously viewed test. Bootstrap by trajectory, 10000 seed 42, two-sided sign test."
+}

@@ -1,0 +1,16 @@
+{
+  "files": {
+    "stack_features.py": "e0d43906ad56cad9b8b9e22d46362e22fa21a604efe64805a6d127da6f061301",
+    "regional_joint.py": "d27a86afe4370cf67697c5730a361a472f94d62ad3b63c75062d9e06fcbadddd",
+    "regional/joint_lock.json": "2c969c9a4c2a89bea8fefe449cb33acb337337c6a66f2c1aee54c0abb74ffa0a",
+    "regional/stack_lock.json": "d04329f45156f06153d6b812ce5034efc08ec71a15dcaecb3c5bfff274c5e866",
+    "regional/settings.json": "b332a21574b0389386f4ed7756da93f4c5dc588eafced6abc282422f1fcc6bf5",
+    "manifest.json": "8236accfe8e4e4c320e0d0c48c01cf8e3cb8d604d9b4768cac65fd189734b44f",
+    "fit.py": "1f0fbcf35fb9805d8a20c5aef258c1ad7a517dc7cbdd51c14d934f5c0ed02aeb",
+    "common.py": "e85bef253e1d1d89c094d2cf5bcdbc199aea4e462b1c9ea994d8c0f3bb8183a6",
+    "eval_readout.py": "cbf0ccf34dc2b49e80a687507cb00842447e6d155677babc29d7b45c24f5836a",
+    "regional_stack.py": "4f07321fe5e87c49f94e11f9144cb6cd1b8b292dd73ac8e89f687385b971cfda",
+    "regional.py": "70ac7826d3eb342c408bccec3bc78d2386a1d9e8df47a8c2dd7e4e3b95b17a91"
+  },
+  "rule": "Recreate out-of-fold head predictions for the 159 non-reference training paths. Fit stacking weights only on those predictions. Choose regularization on 20 validation paths by mean path RMSD. No test access in feature construction."
+}

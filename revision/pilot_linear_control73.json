@@ -1,0 +1,110 @@
+{
+  "name": "linear_control",
+  "seed": 73,
+  "selected": 17,
+  "validation": 0.6672729253768921,
+  "epochs": [
+    {
+      "epoch": 1,
+      "validation": 0.6947164535522461,
+      "J": null
+    },
+    {
+      "epoch": 2,
+      "validation": 0.6860963106155396,
+      "J": null
+    },
+    {
+      "epoch": 3,
+      "validation": 0.6829093098640442,
+      "J": null
+    },
+    {
+      "epoch": 4,
+      "validation": 0.6807569265365601,
+      "J": null
+    },
+    {
+      "epoch": 5,
+      "validation": 0.6796613931655884,
+      "J": null
+    },
+    {
+      "epoch": 6,
+      "validation": 0.6765207052230835,
+      "J": null
+    },
+    {
+      "epoch": 7,
+      "validation": 0.6756724119186401,
+      "J": null
+    },
+    {
+      "epoch": 8,
+      "validation": 0.6748524904251099,
+      "J": null
+    },
+    {
+      "epoch": 9,
+      "validation": 0.6729661822319031,
+      "J": null
+    },
+    {
+      "epoch": 10,
+      "validation": 0.6716448068618774,
+      "J": null
+    },
+    {
+      "epoch": 11,
+      "validation": 0.6703945398330688,
+      "J": null
+    },
+    {
+      "epoch": 12,
+      "validation": 0.6702646613121033,
+      "J": null
+    },
+    {
+      "epoch": 13,
+      "validation": 0.6694257259368896,
+      "J": null
+    },
+    {
+      "epoch": 14,
+      "validation": 0.6683307886123657,
+      "J": null
+    },
+    {
+      "epoch": 15,
+      "validation": 0.6682884693145752,
+      "J": null
+    },
+    {
+      "epoch": 16,
+      "validation": 0.6676110029220581,
+      "J": null
+    },
+    {
+      "epoch": 17,
+      "validation": 0.6672729253768921,
+      "J": null
+    },
+    {
+      "epoch": 18,
+      "validation": 0.6673210859298706,
+      "J": null
+    },
+    {
+      "epoch": 19,
+      "validation": 0.6673560738563538,
+      "J": null
+    },
+    {
+      "epoch": 20,
+      "validation": 0.6673017144203186,
+      "J": null
+    }
+  ],
+  "seconds": 50.358784755691886,
+  "parameters": 636258
+}

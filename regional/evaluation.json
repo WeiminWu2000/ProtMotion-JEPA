@@ -1,0 +1,46 @@
+{
+  "files": {
+    "regional_eval.py": "f928464304f51397b55d86c73596257f5d7db89804b4fb76c8da3f7ea6e6c461",
+    "regional_joint.py": "d27a86afe4370cf67697c5730a361a472f94d62ad3b63c75062d9e06fcbadddd",
+    "regional/joint_lock.json": "2c969c9a4c2a89bea8fefe449cb33acb337337c6a66f2c1aee54c0abb74ffa0a",
+    "regional/joint_cv.json": "0796de793863317c739a8378685fbcaf482efbbd79db44830951f1fc761a4d7f",
+    "regional/joint_design.json": "f514f10e2cc2865e02962f813153df476de79153535b1ccd11d1d8cc803b8944",
+    "regional/stack_lock.json": "d04329f45156f06153d6b812ce5034efc08ec71a15dcaecb3c5bfff274c5e866",
+    "regional/stack_cv.json": "7125cea19da09e10c1e92d1c6ea4b7849a3509b147152b782c2cbd93a0d49726",
+    "regional/comparison_plan.json": "66997da7d45572dfa72a6dc9c0928d93119c0bc0ca566460f392b80842ce0875",
+    "regional/stack_design.json": "6f5207e9566908758814c390e7b13d2d918c9ac096375ce2e7cd2184a0b1583a",
+    "regional/design.json": "c81bc378ad7ebebc22b5e6a6aad6838aa2604521342e6ab2bf618e4755564f29",
+    "regional/settings.json": "b332a21574b0389386f4ed7756da93f4c5dc588eafced6abc282422f1fcc6bf5",
+    "readout/blend_lock.json": "1d93d54af2ad3e121dc114e32117ad8e1b83891ac6860a72b06ea05705cc2e3d",
+    "runs/readout/predictions.npz": "a50b58557abab2b175daf348fccea083b42b141170bfe344d65aa2d99c2d6898",
+    "runs/bench/predictions.npz": "6b894fbd8434dc8ed65c9039af1453b81f645f11d7d3c2eea72cb215fad02a4b",
+    "benchmark/paths.csv": "61f1f06aac8371eeb29f1427ce303d5358afced243c49cd2d4ad9d12e06ca597",
+    "manifest.json": "8236accfe8e4e4c320e0d0c48c01cf8e3cb8d604d9b4768cac65fd189734b44f"
+  },
+  "primary": "present",
+  "plan": {
+    "status": "Exploratory. The original 20 test paths were seen in earlier rounds. New labels and settings will be locked using development data.",
+    "endpoint": "Mean whole-path CA RMSD at t+10 from eight observed frames in the shared CORE reference, Angstroms. Positive reduction favors the predictive arm.",
+    "selection": "Use validation whole-protein RMSD for choice of predictors. Require a lower validation and five-fold development mean than the previous predictive model before reopening test. Compare on the 20 test paths once after locking.",
+    "family": [
+      "supervised",
+      "present",
+      "previous_non_jepa",
+      "transformer",
+      "gvp",
+      "egnn"
+    ],
+    "primary": "Exact two-sided paired sign-flip test of mean differences, all 1048576 signs per contrast, under within-path exchangeability. Holm adjustment across the six listed contrasts at 0.05. Identify the strongest non-JEPA by validation RMSD before testing.",
+    "secondary": "Two-sided exact sign tests with separate Holm adjustment, path wins, 95% percentile intervals using 10000 whole-path resamples and seed 42. Also show the previous JEPA model.",
+    "baseline_scores_A": {
+      "transformer": 0.658774,
+      "gvp": 0.646302,
+      "egnn": 0.644231
+    },
+    "neural_seeds": [
+      17,
+      42,
+      73
+    ]
+  }
+}

@@ -1,0 +1,152 @@
+{
+  "linear_fit": {
+    "rank": 8,
+    "ridge": 10,
+    "inputs": "training Z_t",
+    "targets": [
+      "Z_t",
+      "Z_t+10"
+    ],
+    "frozen": true
+  },
+  "linear_source": "d0c8a72d8569743b41cd9a80b5994ea65d3dd73c1b770ad47ea1f8fae5de10ad",
+  "validation": {
+    "B": {
+      "per_seed": [
+        0.6804468035697937,
+        0.6810578107833862,
+        0.6804491281509399
+      ],
+      "mean": 0.6806512475013733
+    },
+    "C": {
+      "per_seed": [
+        0.681047797203064,
+        0.683759331703186,
+        0.6828755140304565
+      ],
+      "mean": 0.6825608809789022
+    },
+    "linear_control": {
+      "per_seed": [
+        0.6681081056594849,
+        0.6683598756790161,
+        0.6672729253768921
+      ],
+      "mean": 0.6679136355717977
+    },
+    "linear_future": {
+      "per_seed": [
+        0.6655851602554321,
+        0.6659082770347595,
+        0.6656980514526367
+      ],
+      "mean": 0.6657304962476095
+    },
+    "weak": {
+      "per_seed": [
+        0.680249810218811,
+        0.6811433434486389,
+        0.6804801225662231
+      ],
+      "mean": 0.6806244254112244
+    },
+    "absolute": {
+      "per_seed": [
+        0.6803799271583557,
+        0.6810898780822754,
+        0.6806002855300903
+      ],
+      "mean": 0.6806900302569071
+    },
+    "projected": {
+      "per_seed": [
+        0.6801894903182983,
+        0.6813175082206726,
+        0.6805475354194641
+      ],
+      "mean": 0.6806848446528116
+    },
+    "motion": {
+      "per_seed": [
+        0.6799205541610718,
+        0.6820613145828247,
+        0.6816816329956055
+      ],
+      "mean": 0.6812211672465006
+    },
+    "masked_control": {
+      "per_seed": [
+        0.6762450933456421,
+        0.6784750819206238,
+        0.6774027943611145
+      ],
+      "mean": 0.6773743232091268
+    },
+    "masked_future": {
+      "per_seed": [
+        0.677597165107727,
+        0.6793292760848999,
+        0.6781986951828003
+      ],
+      "mean": 0.6783750454584757
+    },
+    "masked_projected": {
+      "per_seed": [
+        0.6756312251091003,
+        0.6794937252998352,
+        0.6771945953369141
+      ],
+      "mean": 0.6774398485819498
+    }
+  },
+  "chosen": "linear_future",
+  "control": "linear_control",
+  "comparison": "lowest three-seed validation mean among JEPA pilots; compare with matched masking or rank-8 present reconstruction",
+  "seeds": [
+    17,
+    42,
+    73
+  ],
+  "settings": {
+    "linear_control": [
+      "absolute",
+      0.0
+    ],
+    "linear_future": [
+      "absolute",
+      0.0
+    ],
+    "weak": [
+      "delta",
+      0.02
+    ],
+    "absolute": [
+      "absolute",
+      0.05
+    ],
+    "projected": [
+      "projected",
+      0.02
+    ],
+    "motion": [
+      "motion",
+      0.02
+    ],
+    "masked_control": [
+      "absolute",
+      0.0
+    ],
+    "masked_future": [
+      "absolute",
+      0.1
+    ],
+    "masked_projected": [
+      "projected",
+      0.02
+    ]
+  },
+  "original": "eee92aa8199c66a6b8df97c3bcd9f1bf2ce1a63eb76a501cb2f0f89cceed1458",
+  "source": "d974b8b9f65344fe8cdf62fb55f5227d5f970da0bb1806e3a486374a152bf9d2",
+  "evaluator": "b3a5a92525cf2e99bbc0d5d1f4fd3083582b013aa2947ce7b2aa7f783f9e7ccc"
+}

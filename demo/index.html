@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Protein-JEPA · A pause in the opening</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f6f7f5;color:#152d39;font:16px/1.45 system-ui,sans-serif}main{width:min(1360px,94%);margin:auto;padding:26px 0 36px}
+header,.line,.bar,.legend,nav{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}header{margin-bottom:20px}h1,h2,p{margin:0}h1{font:normal clamp(32px,3.1vw,56px)/1.15 Georgia,serif;letter-spacing:-1.5px;margin:6px 0}h2{font-size:20px;letter-spacing:-.4px}small,.muted,footer{color:#506773;font-size:14px}.tag{font-size:12px;font-weight:750;letter-spacing:1.8px;text-transform:uppercase;color:#116868}a{color:#184bad;text-underline-offset:3px}article,aside,.scores{background:white;border:1px solid #d5dede;border-radius:17px;overflow:hidden}.grid{display:grid;grid-template-columns:1.95fr 1fr;gap:18px}article{display:flex;flex-direction:column}aside,.scores{padding:22px 26px}nav{padding:15px 20px;background:#fff;border-bottom:1px solid #e4eaea}button,select{border:1px solid #ccd7dc;background:#fff;color:inherit;font:600 15px system-ui;border-radius:9px;min-height:44px;padding:9px 14px;cursor:pointer}button:hover,select:hover{background:#eef4fe}button[aria-pressed=true]{background:#e8efff;color:#163ea7;border-color:#295ade}button:focus-visible,select:focus-visible,input:focus-visible,canvas:focus-visible{outline:3px solid #db8413;outline-offset:2px}
+#stage{position:relative;flex:1;min-height:355px;background:radial-gradient(ellipse at 48% 53%,white 30%,#f2f6f7)}#view{display:block;position:absolute;inset:0;width:100%;height:100%;touch-action:none;cursor:grab}#view:active{cursor:grabbing}.stamp,.hint{position:absolute;left:20px;top:14px;pointer-events:none;font-size:14px;background:#ffffffdc;padding:5px 8px;border-radius:6px}.hint{top:auto;bottom:12px;color:#536777;font-size:13px}#reset{position:absolute;top:14px;right:16px;background:#ffffffe0;font-size:13px}
+.legend{padding:14px 20px;justify-content:center;gap:12px 20px;font-size:14px;font-weight:600}.legend span:before{content:'';display:inline-block;width:17px;height:5px;border-radius:6px;margin:0 6px 3px 0;background:var(--c)}.controls{padding:0 20px 16px}.controls input{flex:1;min-width:90px;accent-color:#2256ce;height:32px}.mono,output,td{font-variant-numeric:tabular-nums}.methods{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:14px 0}aside p{font-size:15px;color:#49616e}#description{min-height:46px}.primary{background:#204ec3;color:white;border:none;width:100%;margin:14px 0 10px;min-height:49px;font-size:16px}.primary:hover{background:#123d9a}#error{display:block;text-align:center;font-size:15px;min-height:26px;font-weight:650}hr{border:0;border-top:1px solid #dce4e5;margin:15px 0}#chart{display:block;width:100%;height:125px}
+.scores{margin-top:18px;display:grid;grid-template-columns:1fr 1.3fr;gap:32px;align-items:center}.scores p{margin:7px 0}.scores a{font-size:14px}table{border-collapse:collapse;width:100%;font-size:14px}td,th{text-align:right;padding:5px;border-bottom:1px solid #e6eded}td:first-child,th:first-child{text-align:left}tbody tr:last-child{color:#1948b7}footer{padding:18px 5px}footer p+p{margin-top:7px}
+@media(max-width:850px){.grid,.scores{grid-template-columns:1fr}.scores{gap:15px}main{width:95%;padding-top:16px}header{padding:0 6px}#stage{min-height:360px}.legend{gap:9px 12px;font-size:13px}nav,aside,.scores{padding:14px}.controls{padding:0 12px 12px}button,select{padding:8px 10px;font-size:14px}.bar{gap:6px}.hint{font-size:12px;left:7px}.stamp{left:7px}.scores table{font-size:12px}td,th{padding:5px 2px}#description{min-height:auto}}
+@media(min-width:851px) and (max-height:950px){
+main{padding-top:14px}header{margin-bottom:12px}h1{font-size:40px;margin:2px 0}aside{padding:16px 22px}.scores{padding:12px 22px;margin-top:12px}.scores p{margin:3px 0}td,th{padding:4px}#stage{min-height:305px}.methods{margin:9px 0}.primary{margin:8px 0 6px}hr{margin:9px 0}#chart{height:108px}nav{padding:10px 17px}.legend{padding:10px}.controls{padding-bottom:10px}
+}
+</style></head>
+<body><main>
+<header><div><div class="tag">Protein-JEPA &nbsp; / &nbsp; Research note 01</div><h1>Can a model anticipate a protein opening?</h1><p class="muted">Watch eight frames of adenylate kinase. Compare one forecast with the simulation ten saved frames later.</p></div></header>
+<div class="grid"><article>
+<nav><label>Test path &nbsp;<select id="path"></select></label><strong id="origin" class="mono"></strong></nav>
+<div id="stage"><canvas id="view" tabindex="0" aria-label="Rotatable 3D Cα traces. Drag or use arrow keys to rotate."></canvas><div class="stamp" id="stamp"></div><button id="reset">Reset view</button><div class="hint">Drag to rotate · Scroll to zoom</div></div>
+<div class="legend"><span style="--c:#8998a6">CORE</span><span style="--c:#008681">NMP</span><span style="--c:#df8d15">LID</span><span style="--c:#205aea">Forecast</span><span style="--c:#15934f" id="trueLabel">Simulation</span></div>
+<div class="controls"><div class="bar"><button id="play">Play history</button><input type="range" id="slider" min="0" aria-label="Forecast origin"><output id="count"></output></div></div>
+</article><aside>
+<div class="tag">One window &nbsp; / &nbsp; Seed 42</div><h2 style="margin-top:5px">Choose a forecast</h2>
+<div class="methods"><button data-m="B">B · Temporal</button><button data-m="C">C · + JEPA</button><button data-m="persistence">Persistence</button><button data-m="velocity">Velocity</button></div>
+<p id="description"></p>
+<button class="primary" id="reveal">Reveal simulation</button><output id="error" aria-live="polite"></output>
+<hr><div class="line"><strong>LID to CORE</strong><small>Centroid distance · Å</small></div>
+<canvas id="chart" aria-label="Observed distances and a single forecast by saved frame index"></canvas>
+<p class="muted">Dots show saved frames. The gap spans ten frame indices, with no intermediate predictions.</p>
+</aside></div>
+<section class="scores"><div><div class="tag">All held-out paths &nbsp; / &nbsp; Three paired seeds</div><h2>Does the extra loss help?</h2><p id="effect"></p><a href="results.svg" download>Download results SVG ↓</a></div>
+<table><thead><tr><th>Forecast</th><th>Cα RMSD</th><th>LID RMSD</th><th>Outside range¹</th></tr></thead><tbody id="scores"></tbody></table></section>
+<footer><p>¹ Fraction of adjacent Cα distances outside 3.4–4.2 Å. Errors average windows within each path, then paths equally. The interval resamples 20 paths conditional on the trained models.</p>
+<p>Directed DIMS transitions of one protein. Saved frames have no calibrated time scale. These coarse traces do not establish natural dynamics or all-atom validity.</p>
+<p>AdK DIMS data by Oliver Beckstein, Sean L. Seyler and Avishek Kumar · <a href="https://doi.org/10.6084/m9.figshare.7165306.v2">Figshare via MDAnalysisData</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. We aligned each frame on CORE, selected windows and extracted Cα traces. Original Canvas renderer, no external libraries.</p></footer>
+</main><script src="data.js"></script><script src="app.js"></script></body></html>

@@ -1,0 +1,28 @@
+{
+  "source": "fc719e5b6946834990842f92e9d36d135429985a34714dd4b4a57c2c3e03c5ed",
+  "features": "a0234edf501e27d0800a8eb5a584d5df66353a7159ff8efac318ff26497d5f47",
+  "design": "d79d4bc8fd4e3648ca34a43e64d90c3b31544ef20aaeee9f8a5d468197e0fb06",
+  "pairs": [
+    [
+      "locked_future",
+      "locked_present"
+    ],
+    [
+      "locked_future",
+      "locked_supervised"
+    ],
+    [
+      "adaptive_future",
+      "adaptive_present"
+    ],
+    [
+      "adaptive_future",
+      "adaptive_supervised"
+    ],
+    [
+      "adaptive_future",
+      "locked_future"
+    ]
+  ],
+  "method": "Two-sided corrected paired t across 5 folds, Holm over five contrasts. Exploratory. Earlier component settings and blends are fixed across folds."
+}

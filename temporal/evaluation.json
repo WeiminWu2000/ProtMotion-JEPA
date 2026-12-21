@@ -1,0 +1,14 @@
+{
+  "files": {
+    "temporal_eval.py": "1cbc910904f652b22a6be6c8c285b486ce34539d01d7bd8b49153dd4f37a6429",
+    "temporal_pool.py": "48e66e72c5e055e961ff26910511fe7813c6d10b9f0793e291f6e46a1687489a",
+    "temporal/lock.json": "e7d744a3462ba9ed01336d75feb3c883bf9920d4590280ed488d54aa792a968c",
+    "temporal/cv.json": "33fb4d96c04696d65094d13021368e2bf056b522f5d544c72674d273c1956a40",
+    "runs/innovation/predictions.npz": "d8423aaaaa49d899527c998b2c6473485e402bfa1f946f761be384be7081739c",
+    "innovation/lock.json": "e1fb755080a43122be9f88239802405e4953483934bb2b39a2eb2820f2b1b695",
+    "history/lock.json": "0bddce07898994439a8767f116e5363824250821e0c5729a95859f86a6fe1351",
+    "advance/lock.json": "7a195096a64e83c1a2c9f7860e8c51d112580c08c9a822dc195ce1ca87209d8f"
+  },
+  "primary": "supervised",
+  "description": "Reused test paths, no further model selection. Two-sided sign test and 10000 whole-path bootstrap samples with seed 42."
+}

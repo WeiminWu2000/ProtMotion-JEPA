@@ -1,0 +1,25 @@
+{
+  "design": "d286ac9400c28614257e9a9568a07fdf1072d4c2467bb75521ed65019945689c",
+  "validation": "7322a2f95f041096b3d6cce212988a14e0f91f26ff58c03c17c82bb7a91e9a98",
+  "diagnostic": {
+    "future": [
+      1.0,
+      0.1,
+      0.3
+    ],
+    "present": [
+      0.1,
+      0.1,
+      0.1
+    ],
+    "geometry": [
+      1.0,
+      0.1,
+      0.1
+    ],
+    "direct": [
+      1.0,
+      0.03
+    ]
+  }
+}

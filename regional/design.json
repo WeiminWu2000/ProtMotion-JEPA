@@ -1,0 +1,15 @@
+{
+  "files": {
+    "regional.py": "70ac7826d3eb342c408bccec3bc78d2386a1d9e8df47a8c2dd7e4e3b95b17a91",
+    "history_jepa.py": "2120652423d32d160516e98e3c0aa44b1ddbd7da3a7f0dd8cd72ae6326ae00ac",
+    "adaptive.py": "82bcdb45493360537392a430e3c580f4c9465e5efc0e2f883e7a77e79d719ed9",
+    "motion.py": "6f7b0013c2338e70cf48168ca96e9d97d2305ecc96e13d50f04de84c33bec1c1",
+    "joint_target.py": "a4473d0cf4c8edb18a6dccd80f65bddf09d33cf95b6baba0412862cdc4cc3463",
+    "innovation.py": "78ac76913cc13b412db95f4cbba107f5cc3fedaa67dc345e69d7ae7699d68ed6",
+    "temporal_pool.py": "48e66e72c5e055e961ff26910511fe7813c6d10b9f0793e291f6e46a1687489a",
+    "readout/blend_lock.json": "1d93d54af2ad3e121dc114e32117ad8e1b83891ac6860a72b06ea05705cc2e3d",
+    "readout/blend_cv.json": "61a183fdb8409be3dc699f6b0d58ed0a34fe8bf6095c662499d53a8a203a953f",
+    "manifest.json": "8236accfe8e4e4c320e0d0c48c01cf8e3cb8d604d9b4768cac65fd189734b44f"
+  },
+  "rule": "Use validation whole-path RMSD to tune each arm. Compare to previous locked readout. Never use test results for selection."
+}

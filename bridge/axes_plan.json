@@ -1,0 +1,18 @@
+{
+  "files": {
+    "predictive_axes.py": "3fbca304511aec47ab037f3400a718ac76b5e0ac89df4a3100d4e7642ff338ac",
+    "bridge.py": "ee8ffd331071332f4fa2ea91d6254bebe87e429c8e1b2fc79d075404fbc64f66",
+    "bridge_modes.py": "a6b1ed512ff03251f86c72e2119c8f4c168d5d61aad24d79d2395b5eac72dfd9",
+    "bridge/modes.json": "14175c07c332ec20222f61cb3570a30181da33dc5faa0a45b6f4dca4da67fd5c",
+    "nested_fit.py": "fc719e5b6946834990842f92e9d36d135429985a34714dd4b4a57c2c3e03c5ed",
+    "manifest.json": "8236accfe8e4e4c320e0d0c48c01cf8e3cb8d604d9b4768cac65fd189734b44f"
+  },
+  "cuts": [
+    0,
+    16,
+    64,
+    192,
+    512
+  ],
+  "rule": "Both arms share the strongest prior present forecast, regularization, eight calibration coefficients, input features, and data. Only the time of the latent target differs. Fit coefficients on validation. Compare future with present, baseline and prior modes JEPA using corrected fold t and Holm. Development only."
+}

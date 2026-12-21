@@ -1,0 +1,15 @@
+{
+  "source": "14175c07c332ec20222f61cb3570a30181da33dc5faa0a45b6f4dca4da67fd5c",
+  "rule": "Post hoc comparison against the stronger original present control. Sensitivity across three comparisons only. No control over the entire development history.",
+  "gain": 0.00015849128380223567,
+  "wins": 96,
+  "fold_gains": [
+    6.0984295842794745e-05,
+    0.00023426622592349206,
+    7.988959673711077e-05,
+    0.0002180852670819189,
+    0.0002005452188975918
+  ],
+  "raw_p": 0.04410380815451853,
+  "three_comparison_holm": 0.08820761630903706
+}

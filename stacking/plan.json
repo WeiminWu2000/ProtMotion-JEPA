@@ -1,0 +1,9 @@
+{
+  "scope": "Exploratory reuse of the original 20 test paths. No test data for training, weight estimation or model selection.",
+  "selection": "Fit on out-of-fold component predictions from the 159 non-reference training paths. Tune only on whole-path mean validation RMSD, including an identity choice. Test once with locked settings only if validation improves over regional JEPA and both validation-tuned non-JEPA controls.",
+  "family": ["present","supervised","regional_present","readout_present","transformer","gvp","egnn"],
+  "endpoint": "Mean paired difference in whole-trajectory CA RMSD for eight observed frames and a direct t+10 prediction. Positive favors JEPA.",
+  "inference": "Two-sided exact paired sign-flip tests under sign symmetry. Holm adjustment across the seven controls. Separately Holm-adjusted two-sided sign tests and 10000 path bootstrap resamples with seed 42. Report prior JEPA models descriptively. Reuse limits inference.",
+  "baseline_scores_A": {"transformer":0.658774,"gvp":0.646302,"egnn":0.644231},
+  "neural_seeds": [17,42,73]
+}

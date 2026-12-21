@@ -1,0 +1,12 @@
+{
+  "files": {
+    "domain_readout.py": "d8a245ca437ce225847883d2a20800b7031ea2585f18283b9c96863d81e7a12d",
+    "latent_readout.py": "804f6dced99d7496444949e7980b7660119b2fb60549527a38100b7690a56c94",
+    "cross_readout.py": "3dcc8efa01e2bf999276f756c3afa74ba44c3f0e9998b954c350a2fcdb24b116",
+    "common.py": "e85bef253e1d1d89c094d2cf5bcdbc199aea4e462b1c9ea994d8c0f3bb8183a6",
+    "temporal_pool.py": "48e66e72c5e055e961ff26910511fe7813c6d10b9f0793e291f6e46a1687489a",
+    "readout/deletion_lock.json": "cf24e851cd78f2345a5e8611e93c077245f9e852b3835a77dc46043b9a613c71",
+    "readout/lock.json": "c2b1691da84fe0fb97ad3921b6a1396add7cadfaaebc25c4d447aaaf72f7044d"
+  },
+  "rule": "Choose on whole-protein validation means. Identical target grids for future, present, and coordinate decoders. Include zero correction. Main comparison against the validation-best non-JEPA from both local and pooled designs. Report every domain, never select by domain scores. Training and validation only."
+}
